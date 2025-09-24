@@ -1,0 +1,14 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "4.1.0",
+  "type": "module",
+  "description": "Apify Actor: Bioladen-Händler-Suche per PLZ+50km; extrahiert Name, Straße, PLZ, Ort, Telefon, E-Mail, Website aus Detail-Modals. Kategorien: Bioläden, Marktstände, Lieferservice.",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.55.1"
+  }
+}
